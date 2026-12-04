@@ -11,3 +11,4 @@ AI人物の口の動き（リップシンク・セリフ・口元の破綻）に
 ## その他
 - [figma-weave-features.md](figma-weave-features.md) — Figma Weave のノード・モデル一覧
 - [PLAN_REVIEW.md](PLAN_REVIEW.md) — AutoFrame（画像/テキスト → プロンプト作成 → チェック → Weave 生成）の構成案のレビューと修正版プラン
+- [PLAN_IMAGE_TO_VIDEO.md](PLAN_IMAGE_TO_VIDEO.md) — 画像→動画パイプラインの詳細プラン（プロンプト5案の選択 → Gemini の顔＋GPT のシーンで顔の置き換え → ノード表示 → 画像の修正・質感 → Seedance Draft → プレビューと修正 → 4K）
