@@ -10,3 +10,4 @@ AI人物の口の動き（リップシンク・セリフ・口元の破綻）に
 
 ## その他
 - [figma-weave-features.md](figma-weave-features.md) — Figma Weave のノード・モデル一覧
+- [PLAN_REVIEW.md](PLAN_REVIEW.md) — AutoFrame（画像/テキスト → プロンプト作成 → チェック → Weave 生成）の構成案のレビューと修正版プラン
